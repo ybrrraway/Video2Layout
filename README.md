@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # Video2Layout: Recall and Reconstruct Metric-Grounded Cognitive Map for Spatial Reasoning
@@ -47,6 +49,7 @@ bash src/ms-swift/sft.sh
 bash src/ms-swift/merge_lora.sh
 
 # RL training
+# Note: rl.sh uses a test data split and is intended for debugging only.
 bash src/EasyR1/examples/rl.sh
 # Merge model
 cd src/EasyR1
